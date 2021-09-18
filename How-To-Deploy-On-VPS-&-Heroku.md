@@ -2,7 +2,7 @@
 
 - Clone this repo:
 ```
-git clone https://github.com/iamLiquidX/SearchX searchx/
+git clone https://github.com/AnimeKaizoku/ArchivistsBot searchx/
 cd searchx
 ```
 
