@@ -2,9 +2,12 @@
 
 - Clone this repo:
 ```
-git clone https://github.com/AnimeKaizoku/ArchivistsBot searchx/
-cd searchx
+git clone https://github.com/AnimeKaizoku/ArchivistsBot
+cd ArchivistsBot
 ```
+
+Note: Windows users can do 
+"py -m" instead of "python3"
 
 ### Install requirements
 
